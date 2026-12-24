@@ -412,5 +412,5 @@ This project is built for the **KLH Hackathon 2026**.
 ---
 
 <p align="center">
-  <strong>Built with ❤️ for the NAAC Hackathon 2026</strong>
+  <strong>Built with ❤️ for the KLH Hackathon 2026</strong>
 </p>
